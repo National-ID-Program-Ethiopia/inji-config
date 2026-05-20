@@ -1,0 +1,33 @@
+{
+  "@context": {
+    "@version": 1.1,
+    "@protected": true,
+    "type": "@type",
+    "schema": "https://schema.org/",
+    "mosip": "https://mosip.io/credential/",
+    "MosipVerifiableCredential": {
+      "@id": "https://national-id-program-ethiopia.github.io/inji-config/contexts/identity.json#MosipVerifiableCredential"
+    },
+    "name": "schema:name",
+    "birthdate": "schema:birthDate",
+    "gender": "schema:gender",
+    "phone_number": "schema:telephone",
+    "email": "schema:email",
+    "address": "schema:PostalAddress",
+    "individual_id": "schema:identifier",
+    "picture": "schema:image",
+    "compressedPicture": "schema:image",
+    "fullName": "schema:name",
+    "dateOfBirth": "schema:birthDate",
+    "phone": "schema:telephone",
+    "UIN": "schema:identifier",
+    "identityQRCode": "schema:Text",
+    "claim169": {
+      "@id": "https://national-id-program-ethiopia.github.io/inji-config/contexts/identity.json#claim169",
+      "@context": {
+        "identityQRCode": "schema:Text",
+        "faceQRCode": "schema:Text"
+      }
+    }
+  }
+}

@@ -20,6 +20,16 @@ This Repository contains configurations for Inji Stack, These are the split up o
 - [data-share-standalone.properties](data-share-standalone.properties) - Standalone Configuration for Datashare is mentioned here, which lets you use datashare service without PMS 
 
 
+### JSON-LD contexts (GitHub Pages)
+
+Published at `https://national-id-program-ethiopia.github.io/inji-config/` when GitHub Pages is enabled on this repo (source: `/` or `main` branch root).
+
+| File | URL |
+|------|-----|
+| [contexts/identity.json](contexts/identity.json) | `https://national-id-program-ethiopia.github.io/inji-config/contexts/identity.json` |
+
+Use that URL in `certify.credential_config.context` and in VC templates `@context` for `MosipVerifiableCredential`.
+
 ### Inji Certify
 
 [certify-default.properties](certify-default.properties) - This file holds only the certify's core properties and will have the last section for properties that is suppose to be overridden by the plugin-usecase properties
